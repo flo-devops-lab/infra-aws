@@ -1,3 +1,5 @@
+Infrastructure décommissionnée à la fin du free tier AWS. Redéployable avec terraform apply
+
 # infra-aws
 Infrastructure AWS personnelle - projet de reconversion DevOps.
 
